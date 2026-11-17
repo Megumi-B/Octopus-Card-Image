@@ -25,6 +25,18 @@ Want to [DIY](https://github.com/Megumi-B/Octopus-Card-Image/wiki/DIY) your own 
 Prepare your image and add the remade logo. You're all good to go!<br>
 
 ### Changelog
+
+<details><summary>17 Nov 2026:</summary>
+Uploaded 7 new card faces.<br>
+<li>屈臣氏集團185週年 - 屈臣氏田徑會</li>
+<li>香港世界宣明會 - 我最鍾意返工！（蕃公）</li>
+<li>香港世界宣明會 - 放假點部署？（粟米仔仔）</li>
+<li>香港世界宣明會 - 放學想去邊？（麥粒粒）</li>
+<li>淘公仔 - 淘寶-天天挖寶</li>
+<li>淘公仔 - 淘寶-淘公仔</li>
+<li>體育係 - 運轉人生同學會</li>
+<br></details>
+
 <details><summary>16 Oct 2026:</summary>
 Uploaded 5 new card faces.<br>
 <li>行善救兒童 - 情緒樂園</li>
