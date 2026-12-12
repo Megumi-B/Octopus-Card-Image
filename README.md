@@ -26,6 +26,16 @@ Prepare your image and add the remade logo. You're all good to go!<br>
 
 ### Changelog
 
+<details><summary>12 Dec 2026:</summary>
+Uploaded 5 new card faces.<br>
+<li>十八 Bro - 十八 Bro打工仔日常</li>
+<li>十八 Bro - 十八 Bro扮工日常</li>
+<li>勝利女神：妮姬 - T.T. STAR × 港島夜景</li>
+<li>勝利女神：妮姬 - 瑪律恰那：海洋進修
+x 港島海岸</li>
+<li>勝利女神：妮姬 - Doro x 港島街頭</li>
+<br></details>
+
 <details><summary>17 Nov 2026:</summary>
 Uploaded 7 new card faces.<br>
 <li>屈臣氏集團185週年 - 屈臣氏田徑會</li>
